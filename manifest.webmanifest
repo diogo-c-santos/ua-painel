@@ -1,0 +1,19 @@
+{
+  "name": "Painel Académico",
+  "short_name": "LEI UA",
+  "description": "Painel pessoal encriptado",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0F56B3",
+  "background_color": "#F6F8FA",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
